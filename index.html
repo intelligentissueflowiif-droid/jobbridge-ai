@@ -10,8 +10,14 @@
 <body>
   <header class="topbar">
     <a class="brand" href="#"><span class="brand-mark">JB</span><span>JobBridge <b>AI</b></span></a>
-    <nav><a href="#how">How it works</a><a href="#jobs">Explore jobs</a><a href="#features">Features</a></nav>
-    <a class="button button-small" href="#dashboard">Get started</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <nav id="site-nav">
+      <a href="#how">How it works</a>
+      <a href="#jobs">Explore jobs</a>
+      <a href="#features">Features</a>
+      <a href="/training-academy">Training Academy</a>
+      <a class="button button-small nav-cta" href="#dashboard">Get started</a>
+    </nav>
   </header>
   <main>
     <section class="hero">
@@ -62,6 +68,7 @@
     </section>
   </main>
   <footer><a class="brand" href="#"><span class="brand-mark">JB</span><span>JobBridge <b>AI</b></span></a><span>© 2026 JobBridge AI · Your career, your control.</span></footer>
+  <script src="nav.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

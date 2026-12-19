@@ -1,0 +1,114 @@
+/* Online Fresher Training Academy page */
+.ac-hero{padding:78px max(7vw,24px) 70px;display:grid;grid-template-columns:1.05fr .95fr;gap:6vw;align-items:center;background:radial-gradient(circle at 85% 15%,#edf3ff 0,transparent 40%),linear-gradient(120deg,#fff,#f8faff)}
+.ac-hero h1{font-family:Manrope,Arial,sans-serif;letter-spacing:-2px;font-size:clamp(38px,5vw,62px);line-height:1.08;margin:20px 0}
+.ac-hero h1 span{color:var(--blue);display:block}
+.ac-hero-copy>p{color:var(--muted);line-height:1.75;max-width:580px}
+.ac-chips{list-style:none;padding:0;margin:28px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.ac-chips li{font-size:12px;font-weight:600;color:#40516a;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px}
+.ac-chips li::before{content:"✓";color:#159768;margin-right:6px}
+
+.ac-path-card{background:#fff;border:1px solid #e6ebf4;border-radius:20px;padding:25px;box-shadow:0 24px 70px #233b6514}
+.ac-path-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.ac-path-head small{color:#8290a3;font-size:10px;letter-spacing:.7px}
+.ac-path-head h3{margin:7px 0 18px;font-size:20px;font-family:Manrope,Arial,sans-serif}
+.ac-badge{background:#e7f7ef;color:#13845d;font-size:11px;font-weight:700;padding:6px 10px;border-radius:999px}
+.ac-path{list-style:none;margin:0;padding:0}
+.ac-path li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid #edf0f5}
+.ac-path i{font-style:normal;flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:#e8f0ff;color:var(--blue);font-weight:700;font-size:13px}
+.ac-path b{display:block;font-size:13px}
+.ac-path small{display:block;font-size:11px;color:var(--muted);margin-top:3px}
+.ac-path-foot{display:flex;justify-content:space-between;align-items:center;margin-top:8px;padding:14px;background:#f7f9fd;border-radius:12px;font-size:12px;color:var(--muted)}
+.ac-path-foot strong{font-size:22px;color:var(--ink)}
+
+.ac-strip span{font-size:15px}
+
+.ac-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ac-grid .info-card{background:#fff;transition:transform .2s,box-shadow .2s}
+.ac-grid .info-card:hover{transform:translateY(-3px);box-shadow:0 16px 40px #233b6512}
+.ac-grid .icon{font-size:19px}
+
+.ac-pricing{background:var(--pale)}
+.ac-plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch;max-width:1100px;margin:0 auto}
+.ac-plan{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px}
+.ac-plan-featured{border:2px solid var(--blue);box-shadow:0 24px 60px #2764e722}
+.ac-ribbon{position:absolute;top:-13px;left:28px;background:var(--blue);color:#fff;font-size:11px;font-weight:700;padding:6px 12px;border-radius:999px}
+.ac-plan-top small{color:var(--blue);font-size:11px;font-weight:700;letter-spacing:1.4px}
+.ac-plan-top h3{font-family:Manrope,Arial,sans-serif;font-size:26px;margin:8px 0 4px}
+.ac-price{display:flex;align-items:baseline;gap:8px;margin:8px 0}
+.ac-price strong{font-family:Manrope,Arial,sans-serif;font-size:40px;letter-spacing:-1px}
+.ac-price span{color:var(--muted);font-size:13px}
+.ac-plan-desc{color:var(--muted);font-size:13px;line-height:1.6;margin:0 0 18px;min-height:42px}
+.ac-list{list-style:none;padding:18px 0 0;margin:0 0 24px;border-top:1px solid var(--line);display:grid;gap:11px;flex:1}
+.ac-list li{font-size:13px;color:#33445c;padding-left:24px;position:relative}
+.ac-list li::before{content:"✓";position:absolute;left:0;top:0;width:16px;height:16px;border-radius:50%;background:#e7f7ef;color:#13845d;font-size:10px;font-weight:700;display:grid;place-items:center}
+.ac-plan .button{width:100%}
+.button-outline{background:#fff;color:var(--blue);border:1.5px solid var(--blue)}
+.button-outline:hover{background:#edf3ff}
+
+.ac-steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:none}
+.ac-steps li{padding:24px;border:1px solid var(--line);border-radius:15px;position:relative}
+.ac-steps span{display:inline-block;color:var(--blue);font-weight:800;font-size:13px;background:#edf3ff;border-radius:8px;padding:6px 9px}
+.ac-steps b{display:block;margin:14px 0 6px;font-size:15px}
+.ac-steps p{margin:0;font-size:13px;line-height:1.65;color:var(--muted)}
+
+.ac-placement{display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:center;background:linear-gradient(135deg,#14243b,#1d3a6b);color:#fff}
+.ac-placement .eyebrow{color:#9cbcff}
+.ac-placement h2{color:#fff}
+.ac-placement p{color:#c4d0e3;line-height:1.75;max-width:520px}
+.ac-placement .ac-note{font-size:12px;color:#9fb0c9;border-left:3px solid #9cbcff;padding-left:12px}
+.ac-checks{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.ac-checks li{background:#ffffff10;border:1px solid #ffffff1f;border-radius:14px;padding:16px 18px 16px 52px;position:relative}
+.ac-checks li::before{content:"✓";position:absolute;left:16px;top:16px;width:24px;height:24px;border-radius:8px;background:#27b77a;color:#fff;font-weight:700;font-size:13px;display:grid;place-items:center}
+.ac-checks b{display:block;font-size:14px}
+.ac-checks span{display:block;font-size:12px;color:#c4d0e3;margin-top:4px}
+
+.ac-enroll{display:grid;grid-template-columns:.85fr 1.15fr;gap:6vw;align-items:start;background:var(--pale)}
+.ac-enroll-copy p{color:var(--muted);line-height:1.75}
+.ac-enroll h2{font-size:38px}
+.ac-mini-list{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+.ac-mini-list li{font-size:13px;color:#40516a}
+.ac-mini-list li::before{content:"✓";color:#159768;font-weight:700;margin-right:8px}
+.ac-form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+textarea{display:block;width:100%;margin-top:7px;padding:13px;border:1px solid #dce4ef;border-radius:8px;font:14px 'DM Sans',sans-serif;color:var(--ink);background:#fff;resize:vertical}
+textarea:focus{outline:2px solid #c9d9ff;border-color:var(--blue)}
+.ac-consent{display:flex;gap:10px;align-items:flex-start;font-weight:500;line-height:1.5}
+.ac-consent input{width:auto;margin:3px 0 0;flex:none}
+.hp-field{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+#enroll-form{position:relative}
+#enroll-form button[disabled]{opacity:.7;cursor:wait}
+.ac-result{margin:0;font-size:13px;line-height:1.5}
+.ac-result.ok{color:#13845d}
+.ac-result.err{color:#c23b3b}
+
+.ac-faq-list{max-width:780px;margin:0 auto;display:grid;gap:12px}
+.ac-faq-list details{border:1px solid var(--line);border-radius:12px;padding:0 20px;background:#fff}
+.ac-faq-list summary{cursor:pointer;font-weight:700;font-size:15px;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.ac-faq-list summary::-webkit-details-marker{display:none}
+.ac-faq-list summary::after{content:"+";color:var(--blue);font-size:20px;line-height:1}
+.ac-faq-list details[open] summary::after{content:"–"}
+.ac-faq-list details p{margin:0 0 18px;color:var(--muted);font-size:14px;line-height:1.7}
+
+/* Simple confirmation page */
+.ac-thanks{min-height:calc(100vh - 160px);display:grid;place-items:center;padding:60px 24px;background:var(--pale)}
+.ac-thanks-card{max-width:520px;text-align:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:40px 30px;box-shadow:0 24px 70px #233b6514}
+.ac-thanks-card h1{font-family:Manrope,Arial,sans-serif;font-size:30px;margin:16px 0 10px}
+.ac-thanks-card p{color:var(--muted);line-height:1.7}
+.ac-thanks-icon{width:56px;height:56px;margin:0 auto;border-radius:16px;background:#e7f7ef;color:#13845d;font-size:28px;display:grid;place-items:center}
+
+@media(max-width:980px){
+  .ac-grid,.ac-plans{grid-template-columns:1fr 1fr}
+  .ac-steps{grid-template-columns:1fr 1fr}
+  .ac-plan-featured{order:-1;grid-column:1/-1}
+}
+@media(max-width:760px){
+  .ac-hero{grid-template-columns:1fr;padding-top:50px;gap:35px}
+  .ac-hero h1{font-size:40px}
+  .ac-grid,.ac-plans,.ac-steps{grid-template-columns:1fr}
+  .ac-plan-featured{grid-column:auto}
+  .ac-placement,.ac-enroll{grid-template-columns:1fr;gap:28px}
+  .ac-enroll h2{font-size:30px}
+  .ac-form-row{grid-template-columns:1fr}
+  .ac-price strong{font-size:36px}
+  .ac-plan-desc{min-height:0}
+  .hero-actions{flex-wrap:wrap}
+}
